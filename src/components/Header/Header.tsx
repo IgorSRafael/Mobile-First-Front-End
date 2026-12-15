@@ -10,7 +10,7 @@ function Header({ isAuthenticated }: HeaderProps) {
     return (
         <header className="home-header">
 
-            <div className="header-info">
+            <div className="header-content">
                 <div>
                     <span>
                         {isAuthenticated ? "Olá, Maria!" : "Bem-vindo!"}

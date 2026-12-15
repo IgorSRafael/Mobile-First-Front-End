@@ -1,53 +1,43 @@
-
 .home-header {
-    width: 100%;
-    background-color: #FFFFFF;
-
+    background-color: white;
     padding: 12px 20px;
-
-    box-sizing: border-box;
 }
 
-.header-info {
+.header-content {
     max-width: 600px;
+    /* Como o conteúdo do cabeçalho é limitado a 600px, 
+    caso a tela for maior que isso, usaremos margin nas horizontais
+    para centralizar o conteúdo e evitar espaçamento exagerado */
     margin: 0 auto;
 
     display: flex;
+    flex-direction: row;
     align-items: center;
-    justify-content: space-between;
-    gap: 12px;
+    justify-content: space-between;    
 }
 
-.header-info span {
-    font-size: 14px;
+.header-content span {
+    font-size: 1rem;
     font-weight: 600;
 }
 
-.header-info p {
-    font-size: 11px;
+.header-content p {
+    font-size: 0.75rem;
+    font-weight: 500;
     color: #666666;
     margin: 3px 0 0;
 }
 
 .login-button {
     background-color: white;
-    border: 1px solid #999999;
-    border-radius: 20px;
+
+    font-size: 0.75rem;
 
     padding: 5px 14px;
 
-    font-size: 11px;
-    cursor: pointer;
-}
+    border: 1px solid #666666;
+    border-radius: 10px;
 
-.header-actions {
-    display: flex;
-    gap: 12px;
-}
-
-.header-actions button {
-    border: none;
-    background: transparent;
-    font-size: 22px;
+    /* Provisório, é necessário implementar o botão */
     cursor: pointer;
 }
