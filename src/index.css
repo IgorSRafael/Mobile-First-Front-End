@@ -1,35 +1,14 @@
-/* Reset básico */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-/* Configurações gerais */
 html {
-    font-family: Arial, Helvetica, sans-serif;
-    scroll-behavior: smooth;
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Helvetica,
+        Arial,
+        sans-serif;
 }
 
 body {
-    min-width: 320px;
-    min-height: 100vh;
-    background-color: #FFFFFF;
-}
-
-/* Elementos de formulário */
-button,
-input,
-textarea {
-    font: inherit;
-}
-
-/* Imagens */
-img {
-    max-width: 100%;
-    display: block;
-}
-
-button {
-    cursor: pointer;
+    font-size: 16px;
 }
