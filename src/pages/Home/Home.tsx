@@ -1,4 +1,5 @@
 import Header from "../../components/Header/Header";
+import RestaurantCard from "../../components/RestaurantCard/RestaurantCard";
 
 import "./Home.css";
 
@@ -8,6 +9,10 @@ function Home() {
     return (
         <div className="home-page">
             <Header isAuthenticated={isAuthenticated} />
+        
+            <main>
+                <RestaurantCard />
+            </main>
         </div>    
     );
 }
