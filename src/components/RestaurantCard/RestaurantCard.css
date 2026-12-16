@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+
+.restaurant-card {
+    position: relative;
+    width: calc(100% - 100px);
+    margin: 38px auto 0;
+}
+
+/* Logo */
+
+.restaurant-logo {
+    position: absolute;
+    background-color: #FDCB0D;
+
+    width: clamp(100px, 30vw, 150px);
+    height: 55px;
+    
+    /* soprepor o logo ao card */
+    top: -34px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    border: 1px solid #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgb(0 0 0 / 20%);
+}
+
+.restaurant-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* informações do restaurante */
+
+.restaurant-info {
+    width: 100%;
+    padding: 0 12px;
+    border: 1px solid #555;
+    border-radius: 30px;
+}
+
+.restaurant-info h3 { /* nome do restaurante */
+    margin: 0 0 5px;
+    color: #222;
+    font-size: 1rem;
+    font-weight: 700;
+
+    margin-top: 27px;
+}
+
+.restaurant-operation { /* informações de funcionamento */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 16px;
+}
+
+.operation-details {
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    
+    gap: 6px;
+
+    color: #555;
+    font-size: 0.8125rem;
+}
+
+.working {
+    padding: 3px 7px;
+    border-radius: 4px;
+
+    background-color: #16A34A;
+
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.operation-arrow { /* !!! Implementar o botão */
+
+}
+
+.restaurant-rating { /* informação de avaliações do restaurante */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-top: 16px;
+    border-top: 1px solid #999;
+
+    margin-bottom: 27px;
+}
+
+.rating-datails {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    gap: 6px;
+
+    color: #555;
+    font-size: 0.8125rem;
+}
+
+/* !!! Implementar a nota conforme a avaliação */
+.rating-datails strong { /* Nota(estrela de 0 à 5) */
+    color: #222
+}
+
+.rating-arrow { /* !!! Implementar o botão */
+
+}
