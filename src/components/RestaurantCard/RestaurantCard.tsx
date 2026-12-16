@@ -1,6 +1,8 @@
 import logo from "../../assets/logo02.png";
 import { Star, ChevronRight } from "lucide-react";
 
+import ImageFrame from "../ImageFrame/ImageFrame";
+
 import "./RestaurantCard.css";
 
 function RestaurantCard() {
@@ -10,7 +12,11 @@ function RestaurantCard() {
             
             {/* logo */}
             <div className="restaurant-logo">
-                <img src={logo} alt="Palhoça" />
+                <ImageFrame
+                    src={logo}
+                    alt="Palhoça Gourmet"
+                    className="restaurant-logo-img"
+                />
             </div>
 
             {/* informações do restaurante */}
