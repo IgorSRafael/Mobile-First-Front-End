@@ -45,7 +45,7 @@ function RestaurantCard() {
                         à direita o botão de mais detalhes */}
 
                     <div className="rating-datails">
-                        <Star size={13} fill="currentColor" />
+                        <Star size={13} fill="black" />
                         <span>
                             <strong>4,5</strong> (1,5 mil avaliações)
                         </span>
