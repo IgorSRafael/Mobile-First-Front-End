@@ -1,4 +1,4 @@
-import { UserRound, Bell } from "lucide-react";
+import Button from "../Button/Button";
 
 import style from "./Header.module.css";
 
@@ -6,11 +6,7 @@ import style from "./Header.module.css";
 //     isAuthenticated: boolean;
 // }
 
-/**
- * 
- * @returns 
- */
-function Header() {
+export default function Header() {
     return (
         
         <header className={style.header}>
@@ -32,9 +28,10 @@ function Header() {
             {/* à direita: botões */}
             <div className={style.headerButtons}>
             {/* {!isAuthenticated ? (  */}
-                <button className={style.buttonLogin}>
-                    Entrar
-                </button>
+                <Button 
+                    title="Entrar"
+                    className={style.buttonLogin}
+                />
             {/* ) : (  */}
                 {/* // 
                     <button arial-label="Perfil">
@@ -49,5 +46,3 @@ function Header() {
         </header>
     );
 }
-
-export default Header;

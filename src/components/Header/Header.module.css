@@ -55,12 +55,16 @@
 .buttonLogin {
     background-color: white;
 
-    font-size: 1rem;
-    font-weight: 500;
+    font-size: 1.1rem;
+    font-weight: 650;
+
+    color: black;
+    
 
     padding: 10px;
-    border: 1px solid gray;
+    border: 1px solid #bcbcbc;
     border-radius: 10px;
 
     margin: 0px;
 }
+
