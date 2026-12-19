@@ -1,0 +1,59 @@
+.ProdcutImg {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+
+    gap: 13px;
+}
+
+/* Imagem do produto */
+.imageFrame {
+    width: 110px;
+    height: 110px;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Informações do produto: nome, descrição e preço */
+
+.imageInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex: 1;
+    min-width: 0;
+    gap: 6px;
+}
+
+.imageInfo h3 { /* Nome do produto */
+    font-size: 16px;
+    font-weight: 600;
+
+    margin: 0;
+    color: black;
+}
+
+.imageInfo p { /* Descrição do produto */
+    font-size: 14px;
+    font-weight: 650;
+    line-height: 1.5;
+    color: #555;
+
+    margin: 0;
+}
+
+.price {
+    font-size: 14px;
+    font-weight: 700;
+
+    color: #c49f0b;
+
+    margin-top: 4px;
+}
