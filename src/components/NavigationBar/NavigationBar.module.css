@@ -1,0 +1,21 @@
+.navigationBar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:space-around;
+}
+
+.homeButton {
+    background-color: white;
+    color: #222;
+}
+
+.searchButton {
+    background-color: white;
+    color: #222;
+}
+
+.receiptButton {
+    background-color: white;
+    color: #222;
+}
