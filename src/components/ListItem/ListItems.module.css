@@ -1,0 +1,15 @@
+.listItems {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+}
+
+.producField {
+    width: 100%;
+    height: 100%;
+    
+    padding: 10px 0px;
+    border-bottom: 1px solid #bcbcbc;
+
+    margin: 0px;
+}
