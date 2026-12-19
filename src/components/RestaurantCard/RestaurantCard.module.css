@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+}
+
+/* O card tem 2 divisões: logo + card de informações do restaurante */
+
+.restaurantCard {
+    display: flex;
+    flex-direction: column;
+
+    position: relative;
+
+    margin: 120px 0px 0px;
+}
+
+/* Logo */
+
+.restaurantLogo {
+    width: 14rem;
+    height: 5.5rem;
+
+    background-color: #FDCB0D;
+    padding: 5px;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgb(0 0 0 / 20%);
+    
+    /* soprepor o logo ao card */
+    position: absolute;
+    top: -70px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.restaurantLogoImage {
+    width: 100%;
+    height: 100%;
+}
+
+/* card de informações do restaurante */
+
+.restaurantInfo {
+    width: 100%;
+
+    padding: 0 12px;
+    border: 1px solid #bcbcbc;
+    border-radius: 30px;
+}
+
+.restaurantInfo h3 { /* nome do restaurante */
+    margin: 0 0 5px;
+    color: black;
+    font-size: 1rem;
+    font-weight: 700;
+
+    margin-top: 27px;
+}
+
+.restaurantOperation { /* informações de funcionamento */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 16px;
+}
+
+.operationInfo {
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    
+    gap: 6px;
+
+    color: #555;
+    font-size: 0.9rem;
+    font-weight: 650;
+}
+
+.operationStatus { /* !!! Implementar o indicador de acordo com o horário */
+    padding: 3px 7px;
+    border-radius: 4px;
+
+    background-color: #16A34A;
+
+    color: white;
+}
+
+.operationAccess { /* !!! Implementar o botão */
+
+}
+
+.restaurantRating { /* informações de avaliação do restaurante */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-top: 16px;
+    border-top: 1px solid #bcbcbc;
+
+    margin-bottom: 20px;
+}
+
+.ratingInfo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    gap: 6px;
+
+    color: #555;
+    font-size: 0.9rem;
+    font-weight: 650;
+}
+
+/* !!! Implementar a nota conforme a avaliação */
+.ratingInfo b { /* Nota(estrela de 0 à 5) */
+    color: rgb(0 0 0 / 100%);
+}
+
+.ratingAccess { /* !!! Implementar o botão */
+
+}
