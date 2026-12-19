@@ -80,14 +80,13 @@
     margin: 5px 0px 0px;
 }
 
-/* Lista de itens à venda completa */
-
-.listItems {
+.listItems { /* Seção Lista de produtos */
     display: flex;
     flex-direction: column;
     align-items: flex-start;
 
     width: calc(100% - 2.5rem);
+    padding-bottom: 100px;
 
     gap: 30px;
 }
@@ -144,4 +143,19 @@
     border-top: 1px solid #bcbcbc;
     
     margin: 5px 0px 0px;
+}
+
+.mainNavigationBar { /* Seção de barra de navegação */
+    background-color: white;
+    
+    position: fixed;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+
+    padding: 16px 16px;
+
+    background-color: white;
+    z-index: 200;
 }

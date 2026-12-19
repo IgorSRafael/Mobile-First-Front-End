@@ -3,6 +3,7 @@ import RestaurantCard from "../../components/RestaurantCard/RestaurantCard";
 import TitleSection from "../../components/TitleSection/TitleSection";
 import Carousel from "../../components/Carousel/Carousel";
 import ListItems from "../../components/ListItem/ListItems";
+import NavigationBar from "../../components/NavigationBar/NavigationBar";
 
 import { sanduichesGourmetList } from "../../data/sanduichesGourmetList";
 import { sanduichesDaCasa } from "../../data/sanduichesDaCasa";
@@ -62,7 +63,7 @@ export default function Home() {
                 </section>
 
                 {/* lista de produtos dispiníveis à venda */}
-                <div className={style.listItems}>
+                <section className={style.listItems}>
                     
                     {/* sublista de sanduíches gourmet */}
                     <div className={style.itemsGourmet}>
@@ -96,7 +97,12 @@ export default function Home() {
                         </div>
                     </div>
 
-                </div>
+                </section>
+
+                {/* Seção de barra de navegação*/}
+                <section className={style.mainNavigationBar}>
+                    <NavigationBar/>
+                </section>
             </main>
 
         </div>    
