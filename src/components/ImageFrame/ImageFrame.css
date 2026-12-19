@@ -5,6 +5,6 @@
 .image-frame img {
     width: 100%;
     height: 100%;
-    object-fit: contain; /* Será necessário criar um atributo para informar a forma de preencher a imagem */
+    object-fit: fill; /* Será necessário criar um atributo para informar a forma de preencher a imagem */
     display: block;
 }

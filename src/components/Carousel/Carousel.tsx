@@ -1,15 +1,14 @@
 import { useEffect, useState } from "react";
-import "./Carousel.css";
+import style from"./Carousel.module.css";
 
-/* O carousel recebe um vetor de imagens e o tempo de duração do autoplay */
 interface CarouselProps {
-    images: string[];
-    duration?: number;
+    images: string[];   /* Imagens exibidas */
+    duration?: number;  /* Tempo de duração de cada imagem */ 
 }
 
 export default function Carousel({
     images,
-    duration = 5000
+    duration = 5000 /* duração de 5 segundo por padrão */
 }: CarouselProps) {
     
     
@@ -39,29 +38,22 @@ export default function Carousel({
     }, [currentIndex, duration, images.length]);
 
     return (
-        <section className="carousel">
+        <section className={style.carousel}>
 
-            {/* imagem atual */}
-            <img 
-                src={images[currentIndex]}
-                alt={`Imagem ${currentIndex + 1}`}
-                className="carousel-image"
-            />
-
-            {/* indicadores de tempo */}
-            <div className="carousel-indicators">
+            {/* Temporizadores */}
+            <div className={style.carouselTimers}>
                 {images.map((_, index) => (
                     <div
                         key={index}
-                        className="carousel-indicator"
+                        className={style.timer}
                     >
                         
                         <div
-                            className={`carousel-progress ${
+                            className={`${style.timerProgress} ${
                                 index < currentIndex
-                                    ? "completed"
+                                    ? style.completed
                                     : index === currentIndex
-                                    ? "active"
+                                    ? style.active
                                     : ""
                             }`}
                             style={{
@@ -71,6 +63,15 @@ export default function Carousel({
 
                     </div>
                 ))}
+            </div>
+
+            <div className={style.carouselImage}>
+                {/* Imagem atual */}
+                <img 
+                    src={images[currentIndex]}
+                    alt={`Imagem ${currentIndex + 1}`}
+                    className={style.carouselImage}
+                />
             </div>
 
         </section>

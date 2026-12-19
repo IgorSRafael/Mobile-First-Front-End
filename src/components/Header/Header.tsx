@@ -1,42 +1,51 @@
 import { UserRound, Bell } from "lucide-react";
 
-import "./Header.css";
+import style from "./Header.module.css";
 
-interface HeaderProps {  
-    isAuthenticated: boolean;
-}
+// interface HeaderProps {  
+//     isAuthenticated: boolean;
+// }
 
-function Header({ isAuthenticated }: HeaderProps) {
+/**
+ * 
+ * @returns 
+ */
+function Header() {
     return (
-        <header className="home-header">
-
-            <div className="header-content">
-                <div>
-                    <span>
-                        {isAuthenticated ? "Olá, Maria!" : "Bem-vindo!"}
-                    </span>
-                    <p>
-                        {isAuthenticated 
-                        ? "Rua Exemplo, Natal - RN"
-                        : "Entre e faça seu pedido"}
-                    </p>
-                </div>
-                {!isAuthenticated ? ( // botão de entrar para usuário não autenticado
-                    <button className="login-button">
-                        Entrar
-                    </button>
-                ) : ( // botões de perfil e notificações para usuário autenticado
-                    <div>
-                        <button arial-label="Perfil">
-                            <UserRound />
-                        </button>
-                        <button arial-label="Notificações">
-                            <Bell />
-                        </button>
-                    </div>
-                )}
+        
+        <header className={style.header}>
+            
+            {/* à esquerda: saudação ao usuário */}
+            <div className={style.headerGreetings}>
+                <span>
+                    {/* {isAuthenticated ? "Olá, Maria!" : "Bem-vindo!"} */}
+                    Bem-vindo!
+                </span>
+                <p>
+                    {/* {isAuthenticated 
+                    ? "Rua Exemplo, Natal - RN"
+                    : "Entre e faça seu pedido"} */}
+                    Entre e faça seu pedido.
+                </p>
             </div>
-
+            
+            {/* à direita: botões */}
+            <div className={style.headerButtons}>
+            {/* {!isAuthenticated ? (  */}
+                <button className={style.buttonLogin}>
+                    Entrar
+                </button>
+            {/* ) : (  */}
+                {/* // 
+                    <button arial-label="Perfil">
+                        <UserRound />
+                    </button>
+                    <button arial-label="Notificações">
+                        <Bell />
+                    </button>
+                 */}
+            {/* )} */}
+            </div>
         </header>
     );
 }
